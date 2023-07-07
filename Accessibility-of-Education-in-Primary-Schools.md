@@ -75,3 +75,27 @@ There are many strategies listed for accessbility of education for elementary sc
 * Use graphic organizers to connect ideas.
 * Read and share stories with students.
 * Provide students with chapter outlines or study guides that highlight key points in their reading.
+
+# Blind and Low Vision strategies 
+Resource: [https://allplaylearn.org.au/primary/teacher/blind/](https://allplaylearn.org.au/primary/teacher/blind/)
+
+**Identify different ways that a child can learn**
+
+* Find out the best size, type and spacing for printed materials. Some students only need bigger text to be able to read. Some might have a certain size or font they like best. Providing extra material like this takes more time, so preparation is important.
+* Use hands-on learning. Students might learn better using touch. Tactile materials (things to touch or hold) can be graphs, charts or drawings with raised printing, or 3D models, which let students use their hands to learn. These take time to prepare or need to be prepared before class. They also might take more time for students to use. The Statewide Vision Resource Centre has a range of tactual books and games ideas.
+* Describe images with words. Describing images verbally or in writing can help students access more types of information. Try combining descriptions of images with large print, Braille or low vision aids.
+* Get students to re-read things. For students who take longer to read, “Repeated reading”, or getting students to re-read material, can help support their reading comprehension.
+
+
+**Best practice tips(part)**
+* Give students work early. Consider handing out work to students who are blind or low vision, or their families, before a class or term so they can pre-learn the material. They can then get a head start or have it reformatted into Braille or large print.
+* Allow more time. Some blind and low vision students may need more time to read material.
+* Consider removing classroom clutter. De-cluttering might help students who are blind or low vision focus. Having a simple classroom structure might help students move around the classroom safely. Consider removing unnecessary furniture and objects.
+* Keep things in the same place. Try to keep things used by students in the same place. Tell a student if you are moving something and show them where it is being moved to.
+
+
+**Curriculum considerations(Science)**
+* Students who are blind or low vision may need extra support and time when learning science, as science can have a lot of visual content (e.g. tables, charts, graphs, plots).
+* 3D models and tactile graphics (large diagrams, graphs, flow diagrams or pictures that have raised surfaces) may help.
+* Teachings tips that might help include [use hands-on learning and Describe images with words](https://allplaylearn.org.au/primary/teacher/blind/#tips).
+
