@@ -46,3 +46,32 @@ During the focus group discussions, some teachers were concerned with the practi
 Participating teachers felt that there was too little collaboration between special educators, regular teachers, and parents. Highlighting the importance of collaboration, one of the teachers said,
 Collaboration is important when you place a child with a disability in a regular class. Teachers need time to prepare, they need to have an individualized education plan, and they need to pass the plan on to the next teacher at the beginning of the next school year. (Class teacher, rural)
 She proposed that “special educators should teach learners with disabilities in a special unit to solve some issues.”
+
+# Strategies for Specific Learning Disability (SLD)
+
+Resource：[https://do2learn.com/disabilities/CharacteristicsAndStrategies/SpecificLearningDisability_Strategies.html](https://do2learn.com/disabilities/CharacteristicsAndStrategies/SpecificLearningDisability_Strategies.html)
+
+There are many strategies listed for accessbility of education for elementary school students.
+
+**Academics & Organization(part)**
+
+* Break learning tasks into small steps.
+* Probe regularly to check understanding.
+* Provide regular quality feedback.
+* Present information visually and verbally.
+* Use diagrams, graphics and pictures to support instruction.
+* Provide independent practice.
+* Model what you want students to do.
+* Clearly define and post classroom expectations for work and behavior.
+
+**Reading(part)**
+
+* Provide a quiet area for reading activities.
+* Use books on tape, and books with large print and big spaces between lines.
+* Provide a copy of class notes to student.
+* Allow alternative forms for book reports.
+* Have students use both visual and auditory senses when reading text.
+* Present material in small units.
+* Use graphic organizers to connect ideas.
+* Read and share stories with students.
+* Provide students with chapter outlines or study guides that highlight key points in their reading.
