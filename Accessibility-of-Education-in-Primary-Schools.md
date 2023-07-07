@@ -39,6 +39,7 @@ During the focus group discussions, some teachers were concerned with the practi
 **Workload and Class Size**
 
 We are teaching large classes because of specialization, it’s a lot of work. You have to make sure that all children are catered for. This is not easy. (Class teacher, urban)
+
 Student teacher ratios are not favorable. We teach large numbers of students. Having a child with a disability is a real problem. It is impossible to give equal attention to all students. (Class teacher, semiurban)
 
 **Collaboration Among Stakeholders**
