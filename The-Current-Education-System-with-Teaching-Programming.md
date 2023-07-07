@@ -35,7 +35,10 @@ This article basically introduce about:
 * How do I get started teaching coding?
 * What are the best resources for teaching coding?
 
+### How do I get started teaching coding?
 
-
+* First steps could be plan the course logistics, get trained to teach the course, make the syllabus, or maybe all three. 
+* As with any new subject or class, it's helpful in the beginning to limit the number of students in the class to a manageable size. If possible, it's also preferable to start with students who have chosen to be there or who have shown an interest in computers and even coding.
+* Coding is fundamentally a creative endeavor, so once students have learned the basics, they can continue honing their craft and taking on more and more sophisticated challenges.
 
 
