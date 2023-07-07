@@ -1,4 +1,4 @@
-## Inclusive education
+##Inclusive education
 Resource：[https://education.qld.gov.au/students/inclusive-education](https://education.qld.gov.au/students/inclusive-education)(https://education.qld.gov.au/students/inclusive-education)
 
 Inclusive education is experienced in Queensland state schools when students are able to access and fully participate in learning with peers of similar age, supported by sound adaptations and teaching strategies that are tailored to individual needs. Inclusion is rooted in all aspects of school life and is supported by culture, policy and daily practice.
