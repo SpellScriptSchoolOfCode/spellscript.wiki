@@ -22,3 +22,27 @@ Reasonable adjustments are recorded in the NCCD in 4 levels:
 3. Supplementary – students receive adjustments in addition to the strategies and resources already available for all students.
 4. Support provided within quality differentiated teaching practice – students are supported through usual school processes, without drawing on additional resources.
 RAR targets additional resources to schools where a student’s adjustment requirements are in the top 3 levels (supplementary, substantial or extensive levels).
+
+# Inclusive Education for Learners With Disabilities in Botswana Primary Schools
+
+Resource：[https://journals.sagepub.com/doi/full/10.1177/2158244012451584](https://journals.sagepub.com/doi/full/10.1177/2158244012451584)
+
+Based on the findings of a qualitative case study, this article describes the experiences of key stakeholders about the inclusion of learners with disabilities in regular schools in the South Central Region of Botswana.
+
+**Teachers’ Experiences**
+
+During the focus group discussions, some teachers were concerned with the practicalities of including learners with disabilities at the classroom level:
+* It is very difficult since most of them cannot write; some of them are very playful and disruptive. They even fight with other learners. They need attention all the time. It is not easy to teach them in a regular class. (Teacher, urban)
+* Teaching students with disabilities is quite challenging; first of all, you have to ensure that the child is safe, and accepted by others; meaning one has to collaborate with parents, students and others; it means extra work. Moreover, we are not trained. I don’t have adequate knowledge and skills to manage such children. (Teacher, semiurban)
+* Students with disabilities need extra help. They need more attention, support and time than other children in their academic work; moreover, we need finish the year’s curriculum. I think, children with disabilities should be taught by special educators, or at least a teacher assistant should be given. Although we have one special educator in our school, she is not trained in special education. She also has to teach her regular class, and so how is she going help me? This is not working. (Teacher, urban)
+
+**Workload and Class Size**
+
+We are teaching large classes because of specialization, it’s a lot of work. You have to make sure that all children are catered for. This is not easy. (Class teacher, urban)
+Student teacher ratios are not favorable. We teach large numbers of students. Having a child with a disability is a real problem. It is impossible to give equal attention to all students. (Class teacher, semiurban)
+
+**Collaboration Among Stakeholders**
+
+Participating teachers felt that there was too little collaboration between special educators, regular teachers, and parents. Highlighting the importance of collaboration, one of the teachers said,
+Collaboration is important when you place a child with a disability in a regular class. Teachers need time to prepare, they need to have an individualized education plan, and they need to pass the plan on to the next teacher at the beginning of the next school year. (Class teacher, rural)
+She proposed that “special educators should teach learners with disabilities in a special unit to solve some issues.”
