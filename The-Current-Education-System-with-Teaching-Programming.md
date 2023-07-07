@@ -1,4 +1,4 @@
-* ### Programming in school technology education: the shaping of a new subject content
+## Programming in school technology education: the shaping of a new subject content
 
 Source: [https://link.springer.com/article/10.1007/s10798-022-09773-y](https://link.springer.com/article/10.1007/s10798-022-09773-y)
 
@@ -6,4 +6,16 @@ Abstract: This paper explores how and under what conditions programming is trans
 
 Background: International school policy reform trends emphasize the necessity to increase and improve the use of digital technologies in teaching and learning activities and to increase school children’s digital competence (Balanskat & Engelhardt, 2015). Common in these global policy initiatives is the addition of elements of computer science, such as programming, to the curriculum. This addition is often justified as a medium to grow computational thinking abilities. Even though there can be significant contextual differences between school systems, it is important that these travelling reform ideas are scrutinized, and experiences shared. From a global perspective, much remains to be learned about how programming can be implemented and utilized in primary education (Crick, 2017; Kjällander & Petersen, 2016; Larke, 2019; Luxton-Reilly et al., 2018; Medeiros et al., 2019).
 
+### The role of programming in compulsory school
 Digital competence is a set of broader cross-curricular learning goals related to digital and social awareness, critical thinking, creativity and problem solving (Skolverket, 2017). The NAE presents programming as a medium, or a ‘learning tool’ for achieving the broader cross-curricular learning goals as well as for achieving subject specific goals in mathematics and technology (Skolverket, 2017). In mathematics, pupils are expected to develop ‘basic programming skills’ to perform and deepen the understanding of mathematics. In technology, programming mainly revolves around understanding the methodology of control and regulation of programmable electronics in the context of construction work.
+
+### Purpose of study
+The aim of the study reported is to investigate technology teachers’ work in the transformation arena as it affects how programming is contextualised and shaped in the technology classroom. The specific research questions are as follows:
+
+RQ1
+How do technology teachers transform programming into technology teaching?
+
+RQ2
+What challenges do teachers face in the process of transforming programming into technology teaching?
+
+In a broader perspective, studying the process by which programming in technology education is understood and transformed into teaching can contribute to the understanding of what school children may learn with and about programming.
