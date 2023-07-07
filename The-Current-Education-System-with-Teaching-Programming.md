@@ -19,3 +19,23 @@ RQ2
 What challenges do teachers face in the process of transforming programming into technology teaching?
 
 In a broader perspective, studying the process by which programming in technology education is understood and transformed into teaching can contribute to the understanding of what school children may learn with and about programming.
+
+
+## Teachers' Essential Guide to Coding in the Classroom
+
+Resource: [https://www.commonsense.org/education/articles/teachers-essential-guide-to-coding-in-the-classroom#How%20do%20I%20get%20started%20teaching%20coding?](https://www.commonsense.org/education/articles/teachers-essential-guide-to-coding-in-the-classroom#How%20do%20I%20get%20started%20teaching%20coding?)
+
+This article basically introduce about:
+
+* What is coding?
+* Why teach coding?
+* Is coding relevant to non-STEM subjects?
+* At what age can students learn coding?
+* What do students need to know before taking coding?
+* How do I get started teaching coding?
+* What are the best resources for teaching coding?
+
+
+
+
+
