@@ -1,4 +1,6 @@
 # Inclusive education
+Yi Yang
+
 Resource：[https://education.qld.gov.au/students/inclusive-education](https://education.qld.gov.au/students/inclusive-education)(https://education.qld.gov.au/students/inclusive-education)
 
 Inclusive education is experienced in Queensland state schools when students are able to access and fully participate in learning with peers of similar age, supported by sound adaptations and teaching strategies that are tailored to individual needs. Inclusion is rooted in all aspects of school life and is supported by culture, policy and daily practice.
@@ -48,6 +50,7 @@ Collaboration is important when you place a child with a disability in a regular
 She proposed that “special educators should teach learners with disabilities in a special unit to solve some issues.”
 
 # Strategies for Specific Learning Disability (SLD)
+Yi Yang
 
 Resource：[https://do2learn.com/disabilities/CharacteristicsAndStrategies/SpecificLearningDisability_Strategies.html](https://do2learn.com/disabilities/CharacteristicsAndStrategies/SpecificLearningDisability_Strategies.html)
 
