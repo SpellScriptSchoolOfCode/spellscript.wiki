@@ -26,6 +26,7 @@ Reasonable adjustments are recorded in the NCCD in 4 levels:
 RAR targets additional resources to schools where a student’s adjustment requirements are in the top 3 levels (supplementary, substantial or extensive levels).
 
 # Inclusive Education for Learners With Disabilities in Botswana Primary Schools
+Yi Yang
 
 Resource：[https://journals.sagepub.com/doi/full/10.1177/2158244012451584](https://journals.sagepub.com/doi/full/10.1177/2158244012451584)
 
@@ -79,7 +80,9 @@ There are many strategies listed for accessbility of education for elementary sc
 * Read and share stories with students.
 * Provide students with chapter outlines or study guides that highlight key points in their reading.
 
-# Blind and Low Vision strategies 
+# Blind and Low Vision strategies
+Yi Yang
+
 Resource: [https://allplaylearn.org.au/primary/teacher/blind/](https://allplaylearn.org.au/primary/teacher/blind/)
 
 **Identify different ways that a child can learn**
