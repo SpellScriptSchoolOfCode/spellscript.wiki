@@ -78,3 +78,45 @@ When students learn by practicing and working with peers, they develop the set o
 Students are given challenges to solve in groups and learn from whatever source is accessible, whether it’s books, senior classmates, the Internet or documentation. The school is there to guide and support them, but they are the ones finding the answers.
 
 This helps them develop problem-solving and critical thinking skills as they learn how to learn by themselves and how to collaborate with others.
+
+# Make 21st Century Education: The Importance of Teaching Programming in Schools
+Yi Yang
+
+Resource：http://www.ijlt.org/uploadfile/2020/0903/20200903031346728.pdf
+
+Children are born eager to learn. Curious by nature, students want to know how to manage digital devices, that means they want to “look in” programs and change them or create the new ones. If we consider the simplest case, our students always ask us to teach them to create the games, in other words to teach them programming. Creating computer games requires more than only programming: at least manage with graphics and
+hardware essentials. Interested and dedicated students can somehow cope with the final issues but deal with programming independently is very difficult for them [4]. This is natural because programming is considered as one of the main challenging and directions of computer science.
+
+**Reasons to Teach Programming**
+
+It will probably be problem-solving and independent decision-making skills.  Coding encourages students to gain new skills that can help them solve various real-life problems.  Students develop the ability to overcome difficulties, not to give up and reach the goal.
+
+Coding improves creativity: by experimenting, kids learn and strengthen their brains.   Even when they make a mistake in coding they learn.   Creativity is part of the learning process because when they try to solve a problem, they use imagination, knowledge, background and experience to find a solution.   When they learn a language, they use it to express themselves.   The same thing happens when learning to code.   Coding allows kids not only be consumers of digital media and technology but to create it.   Instead of simply playing different games or using applications, they can imagine how they are creating their games or websites the way they want, and they’ll have the opportunity to implement their wishes and ideas.
+
+**Main Problems in the Teaching Process**
+
+1.Challenges for teachers are the following: lack of subject knowledge, learning resources, professional development trainings, assessment system, teaching methodologies. Challenges for students are the following: lack of confidence, struggle with problem-solving, less practice, lack of proper guidance, etc.
+
+2.Programming, that is the most difficult part of Computer Science, needs more recognition: computer science is the newest field of study.  It’s so new that most people think that it’s only a university subject and there is no need to teach it in school.  Such views and opinions
+need to change.  It’s necessary to bring not only modern technology in the classroom but to introduce technology education as well.
+
+3.To recognize the importance of teaching programming in school, parents and the community should take more responsibility, be more aware of current processes and technology advances and help the school. Schools need more resources: books, digital resources, and teachers support materials, lesson plans, curriculums, online platforms etc. before many good programming teachers will be available in schools. Then they start to create teaching resources and share with collages.
+
+# On Teaching Programming Fundamentals and Computational Thinking with Educational Robotics: A Didactic Experience with Pre-Service Teachers
+Yi Yang
+
+Resource：https://www.mdpi.com/2227-7102/10/9/214
+
+This paper presents and discusses a didactic experience developed in a pre-service informatics teacher education course related to programming fundamentals, computational thinking, and robotics.
+
+**Teaching Programming: Fundamentals, Difficulties, and Tools**
+
+Programming is one of the computer science areas that, in addition to promoting the development of CT, also promotes and develops concepts such as: algorithm and logical thinking; understanding the syntax, semantics and complexity of a set of different languages; the mastery of the different programming paradigms; and the identification of problems and the respective design and coding of solutions [[10](https://www.mdpi.com/2227-7102/10/9/214#B10-education-10-00214)]. This critical computer science area is nowadays integrated into primary and secondary school curricula around the world.
+Some international organizations (such as Computing at School Group; Computer Science Teacher Association; or Association for Computing Machinery) have defined curricular guidelines to promote students’ computational literacy who should learn the essential contents of programming, like algorithms, sequences, variables, conditionals, loops, synchronism, parallelism, procedures, and debugging, to be able to develop solutions to specific problems.
+
+**Educational Robotics as Pedagogic Strategy**
+
+Educational robotics could be a secure path to introducing CT and programming in early education through activities that involve students in systematic tasks in order to implement a step-by-step sequence of code needed to program a robot to solve a problem, or part of it. Furthermore, educational robotics is a powerful approach to teaching and learning that inspires students to construct and program robots using a specific programming language.
+Papert refers that learning is most effective and contextualized when students experiment and construct things by themselves through interaction with objects like computers and robots. According to Bers, Flannery, Kazakoff, and Sullivan, young students can use simple block-based programming tools and robotics to develop coding and CT skills. In fact, Papert’s constructionist principles, as well as the core patterns of CT proposed by Wing and defined in some CT frameworks, provide a rationale for learning activities with robotics. Furthermore, educational activities based on the use of robotics can help students to assume a more active role in their learning process, to develop many mental skills, and to create new knowledge. Educational robotics activities can draw from the core principles of Piaget’s constructivism, Papert’s constructionism, Vygostsky’s collaborative learning, and Bruner’s discovery learning. Many studies indicate that educational activities have a positive effect on the development of critical thinking, problem-solving, and meta-cognitive skills, as well as on the learning of core programming contents.
+During the learning process of constructing, programming, or interacting with a robot, students apply CT contents, such as abstraction, decomposition, pattern recognition, logical thinking, and debugging. Additionally, students’ achievements and outcomes of their computational practices connect to the problem definition and decomposition, the algorithm designed, the testing and debugging programs, and the robot’s performance when solving the problem.
+
