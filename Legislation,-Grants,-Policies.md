@@ -9,6 +9,10 @@ A ten-week program, where we will make a pitch to the judging panel at the end o
 The program will help us understand the market and devise a sustainable business model.
 Applications close 7 August, 2023 at 12pm.
 
-ilab Accelerator Program
+[ilab Accelerator](https://ventures.uq.edu.au/programs/ilab-accelerator) Program:
+Three month (December to March) program where team receives $10,000 equity-free funding to help get ready for the market and become attractive to investors. Working closely with Entrepreneurs in Residence. ALso have access to UQ Ventures' extensive mentors and investor networks, as well as workshops, industry events and co-working space.  
+Applications are closed now... 
+
+
 
 
